@@ -1,31 +1,31 @@
 {
-  "captured_at": "2026-12-08 10:07:19 KST",
-  "scene_type": "file_explorer",
+  "captured_at": "2026-12-08 18:36:58 KST",
+  "scene_type": "pc_rename",
   "os_profile": "auto",
-  "lesson_title": "[ChooSu Lab Technical Report #145] 다중 스레드 환경의 상호배제(Mutual Exclusion) 원리와 다익스트라(Dijkstra, 1965) 세마포어 및 커널 교착상태(Deadlock) 회피 알고리즘",
+  "lesson_title": "[ChooSu Lab Technical Report #146] 클로드 섀넌(Claude E. Shannon, 1948)의 정보 엔트로피(Information Entropy) 한계와 무손실 압축(Huffman · LZ77) 및 해밍 오류 정정 코드(ECC) 연구",
   "x11_display_server": "TigerVNC Xvnc :99 / Xvfb 1280x800x24 + GTK3 Gdk Pixbuf Capture",
   "kernel_uname": "Linux 7.0.0-1018-aws x86_64",
   "screenshots": [
     {
       "step": 1,
-      "file": "assets/images/2026-12-08/os_step1_20261208_100654.png",
-      "url": "/choosu-lab/assets/images/2026-12-08/os_step1_20261208_100654.png",
+      "file": "assets/images/2026-12-08/os_step1_20261208_183633.png",
+      "url": "/choosu-lab/assets/images/2026-12-08/os_step1_20261208_183633.png",
       "resolution": "1280x800",
-      "size_bytes": 134455
+      "size_bytes": 134760
     },
     {
       "step": 2,
-      "file": "assets/images/2026-12-08/os_step2_20261208_100654.png",
-      "url": "/choosu-lab/assets/images/2026-12-08/os_step2_20261208_100654.png",
+      "file": "assets/images/2026-12-08/os_step2_20261208_183633.png",
+      "url": "/choosu-lab/assets/images/2026-12-08/os_step2_20261208_183633.png",
       "resolution": "1280x800",
-      "size_bytes": 134391
+      "size_bytes": 133986
     },
     {
       "step": 3,
-      "file": "assets/images/2026-12-08/os_step3_20261208_100654.png",
-      "url": "/choosu-lab/assets/images/2026-12-08/os_step3_20261208_100654.png",
+      "file": "assets/images/2026-12-08/os_step3_20261208_183633.png",
+      "url": "/choosu-lab/assets/images/2026-12-08/os_step3_20261208_183633.png",
       "resolution": "1280x800",
-      "size_bytes": 135241
+      "size_bytes": 138458
     }
   ]
 }
